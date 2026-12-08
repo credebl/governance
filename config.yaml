@@ -252,3 +252,9 @@ repositories:
       dev-team: write
       security-managers: read
     visibility: public
+  - name: schema-file-server
+    teams:
+      admins: admin
+      dev-team: write
+      security-managers: read
+    visibility: public
